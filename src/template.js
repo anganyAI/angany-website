@@ -1,4 +1,4 @@
-import { siteName, email, socials, repositories, articleLinks } from './content/shared.js';
+import { siteName, email, socials, repositories, articleLinks, youtubeUrl } from './content/shared.js';
 
 export const escape = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const e = escape;
@@ -83,7 +83,7 @@ function journey(c) {
 
 function notes(c) {
   const n = c.notes;
-  return `<section class="section notes-section container" id="notes" aria-labelledby="notes-title">${sectionHead(n, 'notes-title')}<div class="notes-list">${n.items.map((a, i) => `<article class="note" data-reveal><a href="${articleLinks[i]}"><div class="note-body"><div class="note-meta caption-4"><span>${e(a.type)}</span><span>${e(a.source)}</span><span lang="en">${e(a.language)}</span></div><h3 class="heading-5">${e(a.title)}</h3><p class="body-6">${e(a.description)}</p></div><time class="note-year caption-2">${e(a.year)}</time><span class="note-arrow">${arrow()}</span></a></article>`).join('')}</div><div class="notes-more">${textLink('https://linuxfr.org/users/sboily', n.more)}</div></section>`;
+  return `<section class="section notes-section container" id="notes" aria-labelledby="notes-title">${sectionHead(n, 'notes-title')}<div class="notes-list">${n.items.map((a, i) => `<article class="note" data-reveal><a href="${articleLinks[i]}"><div class="note-body"><div class="note-meta caption-4"><span>${e(a.type)}</span><span>${e(a.source)}</span><span lang="en">${e(a.language)}</span></div><h3 class="heading-5">${e(a.title)}</h3><p class="body-6">${e(a.description)}</p></div><time class="note-year caption-2">${e(a.year)}</time><span class="note-arrow">${arrow()}</span></a></article>`).join('')}</div><div class="notes-more">${textLink('https://linuxfr.org/users/sboily', n.more)}${textLink(youtubeUrl, n.videos)}</div></section>`;
 }
 
 const dice = `<svg class="d20" viewBox="0 0 200 220" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M100 10 183 60 183 160 100 210 17 160 17 60Z"/><path d="M100 10 150 135 50 135Z M17 60 100 10 183 60 150 135 183 160 100 210 50 135 17 160 17 60 50 135M50 135 100 210 150 135"/><path d="M17 60 50 135M183 60 150 135"/></g><text x="100" y="113" text-anchor="middle" fill="currentColor" font-size="36" font-family="Manrope, sans-serif">20</text></svg>`;

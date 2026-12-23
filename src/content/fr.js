@@ -49,7 +49,7 @@ export default {
     today: 'Aujourd’hui', todayText: 'Luge, RoomKit et Tchat N Sign. L’exploration continue.', statement: 'Construire des outils utiles.\nPartager ce que j’apprends.',
   },
   notes: {
-    label: 'Notes & prises de parole', title: 'Quelques idées en chemin', intro: 'Retours d’expérience, conversations et explorations techniques.', more: 'Mes publications sur LinuxFr',
+    label: 'Notes & prises de parole', title: 'Quelques idées en chemin', intro: 'Retours d’expérience, conversations et explorations techniques.', more: 'Mes publications sur LinuxFr', videos: 'Mes vidéos sur YouTube',
     items: [
       { type: 'Interview', year: '2026', title: 'Vingt ans de télécoms, et la suite', description: 'Mon parcours et ma vision de l’IA vocale', source: 'Voice AI Space', language: 'EN' },
       { type: 'Article', year: '2026', title: 'Un assistant vocal, sans le cloud', description: 'Explorer une chaîne vocale entièrement locale', source: 'Blog RoomKit', language: 'EN' },

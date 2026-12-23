@@ -45,7 +45,7 @@ export default {
     today: 'Today', todayText: 'Luge, RoomKit and Tchat N Sign. The exploration continues.', statement: 'Build useful tools.\nShare what I learn.',
   },
   notes: {
-    label: 'Notes & conversations', title: 'Ideas along the way', intro: 'Lessons learned, conversations and technical explorations.', more: 'My writing on LinuxFr',
+    label: 'Notes & conversations', title: 'Ideas along the way', intro: 'Lessons learned, conversations and technical explorations.', more: 'My writing on LinuxFr', videos: 'My videos on YouTube',
     items: [
       { type: 'Interview', year: '2026', title: 'Twenty years in telecom, and what’s next', description: 'My journey and perspective on voice AI', source: 'Voice AI Space', language: 'EN' },
       { type: 'Article', year: '2026', title: 'Your voice assistant doesn’t need the cloud', description: 'Exploring a fully local voice pipeline', source: 'RoomKit blog', language: 'EN' },
