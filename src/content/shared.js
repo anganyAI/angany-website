@@ -4,6 +4,7 @@ export const socials = [
   { name: 'GitHub', icon: 'github-logo', url: 'https://github.com/sboily' },
   { name: 'LinkedIn', icon: 'linkedin-logo', url: 'https://www.linkedin.com/in/sylvainboily/' },
   { name: 'X', icon: 'x-logo', url: 'https://x.com/quintana_' },
+  { name: 'YouTube', icon: 'youtube-logo', url: 'https://www.youtube.com/@blogmotion' },
 ];
 
 // Public references verified on 2026-11-01 (sealwax on 2026-11-16). Never include private repositories.
